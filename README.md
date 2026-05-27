@@ -1,70 +1,177 @@
-# Getting Started with Create React App
+# React Task Manager Application
 
-This project was bootstrapped with [Create React App](https://github.com/facebook/create-react-app).
+## Project Overview
+This project is a Task Manager Application developed using React.js. The application allows users to manage daily tasks by adding, editing, deleting, completing, and filtering tasks. The project was created to understand the fundamentals of React such as components, hooks, state management, props, event handling, and Local Storage. The UI was styled using CSS and simple animations were added using CSS transitions and keyframes for better user experience.
 
-## Available Scripts
+---
 
-In the project directory, you can run:
+## Features
+- Add new tasks
+- Edit existing tasks
+- Delete tasks
+- Mark tasks as completed
+- Filter tasks based on status
+- Sort tasks alphabetically
+- Local Storage support for data persistence
+- Responsive and clean user interface
+- Reusable React components
 
-### `npm start`
+---
 
-Runs the app in the development mode.\
-Open [http://localhost:3000](http://localhost:3000) to view it in your browser.
+## Technologies Used
+- React.js
+- JavaScript (ES6)
+- HTML5
+- CSS3
 
-The page will reload when you make changes.\
-You may also see any lint errors in the console.
+---
 
-### `npm test`
+## React Concepts Implemented
+- Functional Components
+- JSX Syntax
+- Props
+- State Management
+- useState Hook
+- useEffect Hook
+- Event Handling
+- Component-Based Architecture
+- Local Storage Integration
 
-Launches the test runner in the interactive watch mode.\
-See the section about [running tests](https://facebook.github.io/create-react-app/docs/running-tests) for more information.
+---
 
-### `npm run build`
+## Project Structure
 
-Builds the app for production to the `build` folder.\
-It correctly bundles React in production mode and optimizes the build for the best performance.
+```text
+react-task-manager/
+│
+├── public/
+│   └── index.html
+│
+├── src/
+│   ├── components/
+│   │   ├── TaskInput.js
+│   │   ├── TaskList.js
+│   │   └── TaskItem.js
+│   │
+│   ├── App.js
+│   ├── App.css
+│   └── index.js
+│
+├── .gitignore
+├── package-lock.json
+├── package.json
+└── README.md
+```
 
-The build is minified and the filenames include the hashes.\
-Your app is ready to be deployed!
+---
 
-See the section about [deployment](https://facebook.github.io/create-react-app/docs/deployment) for more information.
+## Installation and Setup
 
-### `npm run eject`
+### Step 1: Clone the Repository
 
-**Note: this is a one-way operation. Once you `eject`, you can't go back!**
+```bash
+git clone YOUR_GITHUB_REPOSITORY_LINK
+```
 
-If you aren't satisfied with the build tool and configuration choices, you can `eject` at any time. This command will remove the single build dependency from your project.
+### Step 2: Navigate to the Project Folder
 
-Instead, it will copy all the configuration files and the transitive dependencies (webpack, Babel, ESLint, etc) right into your project so you have full control over them. All of the commands except `eject` will still work, but they will point to the copied scripts so you can tweak them. At this point you're on your own.
+```bash
+cd react-task-manager
+```
 
-You don't have to ever use `eject`. The curated feature set is suitable for small and middle deployments, and you shouldn't feel obligated to use this feature. However we understand that this tool wouldn't be useful if you couldn't customize it when you are ready for it.
+### Step 3: Install Dependencies
 
-## Learn More
+```bash
+npm install
+```
 
-You can learn more in the [Create React App documentation](https://facebook.github.io/create-react-app/docs/getting-started).
+### Step 4: Run the Application
 
-To learn React, check out the [React documentation](https://reactjs.org/).
+```bash
+npm start
+```
 
-### Code Splitting
+The application will run at:
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/code-splitting](https://facebook.github.io/create-react-app/docs/code-splitting)
+```text
+http://localhost:3000
+```
 
-### Analyzing the Bundle Size
+---
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size](https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size)
+## Application Workflow
 
-### Making a Progressive Web App
+### Adding Tasks
+Users can type a task in the input field and add it to the task list.
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app](https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app)
+### Editing Tasks
+Existing tasks can be modified using the edit option.
 
-### Advanced Configuration
+### Deleting Tasks
+Tasks can be removed permanently from the list.
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/advanced-configuration](https://facebook.github.io/create-react-app/docs/advanced-configuration)
+### Completing Tasks
+Users can mark tasks as completed using the checkbox option.
 
-### Deployment
+### Filtering Tasks
+Tasks can be filtered as:
+- All Tasks
+- Completed Tasks
+- Pending Tasks
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/deployment](https://facebook.github.io/create-react-app/docs/deployment)
+### Sorting Tasks
+Tasks are automatically sorted alphabetically for better organization.
 
-### `npm run build` fails to minify
+### Local Storage
+The application uses Local Storage to save task data so that tasks remain available even after refreshing the page.
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify](https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify)
+---
+
+## CRUD Operations Implemented
+
+| Operation | Description |
+|---|---|
+| Create | Add new tasks |
+| Read | Display tasks |
+| Update | Edit and complete tasks |
+| Delete | Remove tasks |
+
+---
+
+## Reusable Components
+
+### TaskInput Component
+Handles task input and adding new tasks.
+
+### TaskList Component
+Displays all tasks in the application.
+
+### TaskItem Component
+Handles editing, deleting, and completing individual tasks.
+
+---
+
+## Challenges Faced
+During development, there were issues related to Local Storage persistence and React state updates. These were solved using the useEffect hook and by properly initializing state from Local Storage.
+
+---
+
+## Learning Outcomes
+This project helped with understanding,
+- How React applications are structured
+- How reusable components are created
+- How state and props work in React
+- How to use React hooks effectively
+- How Local Storage works in React applications
+- How CRUD operations are implemented in frontend development
+
+---
+
+## Deployment
+The project is deployed using:
+- GitHub 
+
+---
+
+## Conclusion
+This project helped in understanding the basics of React.js and component-based frontend development. It also provided practical experience with hooks, state management, reusable components, and Local Storage persistence.
