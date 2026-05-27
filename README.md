@@ -70,7 +70,7 @@ react-task-manager/
 ### Step 1: Clone the Repository
 
 ```bash
-git clone YOUR_GITHUB_REPOSITORY_LINK
+git clone https://github.com/abi178/react-task-manager.git
 ```
 
 ### Step 2: Navigate to the Project Folder
@@ -167,9 +167,15 @@ This project helped with understanding,
 
 ---
 
+## Live Demo
+
+https://react-task-manager-2r2fizhya-abhirami-react.vercel.app
+
+---
+
 ## Deployment
-The project is deployed using:
-- GitHub 
+
+The project was deployed using Vercel.
 
 ---
 
